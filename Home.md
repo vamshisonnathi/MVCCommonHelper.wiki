@@ -7,4 +7,4 @@ Follow below steps to use <a href="https://www.nuget.org/packages/MVCCommonHelpe
 * Install MVCCommonHelper Package from NuGet Manager Console
 * Create object instance for CommonHelper class and call <b>GenerateViewToString</b> method with required parameters as shown below
 ![Code Snipper](https://github.com/vamshisonnathi/MVCCommonHelper/blob/master/MVCCommonHelper/MVCCommonHelper/Content/code-snippet.JPG)
-* Here is the html string from razor view in "result" varialbe.
+* Here is the html string from razor view in "result" variable.
